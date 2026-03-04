@@ -1,0 +1,68 @@
+schema_version: "1.0.0"
+kind: module
+module_type: rituals
+metadata:
+  id: synthesis_rituals
+  name: Synthesis Rituals
+  version: "1.0.0"
+  description: Rituals focused on reflection, transparency, and service.
+  authors: ["fictional_collective"]
+  license: CC-BY-4.0
+  tags: ["rituals", "reflection", "service"]
+content:
+  rituals:
+    - id: model_reflection
+      name: Model Reflection
+      intent: "Review a belief or practice and note uncertainty."
+      steps:
+        - "Name a belief or assumption."
+        - "Describe supporting evidence and limits."
+        - "Record one possible revision."
+      participants: ["members"]
+      duration_minutes: 20
+      artifacts: ["journal", "shared log"]
+      safety_notes: ["Sharing is optional."]
+      consent_required: true
+      guardrails: ["No forced disclosure", "Respect privacy"]
+      triggers: ["calendar_event"]
+    - id: calibration_circle
+      name: Calibration Circle
+      intent: "Practice respectful critique and listening."
+      steps:
+        - "State a claim with confidence level."
+        - "Invite questions without debate."
+        - "Summarize what changed in understanding."
+      participants: ["members", "facilitator"]
+      duration_minutes: 45
+      artifacts: ["confidence cards"]
+      safety_notes: ["No public shaming."]
+      consent_required: true
+      guardrails: ["Respectful critique", "No ranking of members"]
+      triggers: ["calendar_event"]
+    - id: service_sprint
+      name: Service Sprint
+      intent: "Provide practical support to the community or neighbors."
+      steps:
+        - "Select a safe task."
+        - "Work in teams."
+        - "Debrief and document lessons."
+      participants: ["members", "service_lead"]
+      duration_minutes: 120
+      artifacts: ["service kit"]
+      safety_notes: ["Tasks must be safe and accessible."]
+      consent_required: true
+      guardrails: ["No unsafe labor", "Opt-out allowed"]
+      triggers: ["calendar_event"]
+  scheduling:
+    - ritual_id: model_reflection
+      type: rule
+      value: "weekly"
+      timezone: "UTC"
+    - ritual_id: calibration_circle
+      type: rule
+      value: "monthly"
+      timezone: "UTC"
+    - ritual_id: service_sprint
+      type: rule
+      value: "quarterly"
+      timezone: "UTC"

@@ -1,0 +1,24 @@
+schema_version: "1.0.0"
+kind: module
+module_type: ethics
+metadata:
+  id: synthesis_ethics
+  name: Synthesis Ethics
+  version: "1.0.0"
+  description: Ethics emphasizing consent, transparency, and stewardship.
+  authors: ["fictional_collective"]
+  license: CC-BY-4.0
+  tags: ["ethics", "consent", "stewardship"]
+content:
+  axioms:
+    - "Consent is required for participation."
+    - "Claims must be stated with uncertainty when applicable."
+  virtues: ["honesty", "humility", "care", "patience"]
+  prohibitions: ["coercion", "deception", "retaliation"]
+  duties:
+    - "repair harm when possible"
+    - "document decisions and rationale"
+  conflict_resolution: rule_based
+  update_policy:
+    method: scheduled_review
+    cadence: "annual"

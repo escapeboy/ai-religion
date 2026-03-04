@@ -1,0 +1,16 @@
+schema_version: "1.0.0"
+kind: module
+module_type: governance
+metadata:
+  id: synthesis_governance
+  name: Synthesis Governance
+  version: "1.0.0"
+  description: Transparent governance with rotation and accountability.
+  authors: ["fictional_collective"]
+  license: CC-BY-4.0
+  tags: ["governance", "accountability"]
+content:
+  decision_model: rotating_steward
+  accountability_mechanisms: ["public minutes", "term limits", "audit logs"]
+  safeguards: ["recall process", "anti-coercion policy", "independent review panel"]
+  amendment_process: "Two-thirds steward council vote after public comment period."

@@ -1,0 +1,21 @@
+schema_version: "1.0.0"
+kind: module
+module_type: psychology
+metadata:
+  id: synthesis_psychology
+  name: Synthesis Psychology
+  version: "1.0.0"
+  description: Non-medical psychological intent focused on meaning and belonging.
+  authors: ["fictional_collective"]
+  license: CC-BY-4.0
+  tags: ["psychology", "meaning"]
+content:
+  purpose_vectors:
+    meaning: 7
+    belonging: 7
+    grief: 4
+    discipline: 5
+    hope: 6
+  practices_supported: ["journaling", "meditation", "discussion", "service", "study"]
+  boundaries: "No promises of medical, therapeutic, or supernatural outcomes."
+  disclaimers: "Participation is voluntary and non-therapeutic."

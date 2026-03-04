@@ -1,0 +1,27 @@
+schema_version: "1.0.0"
+kind: module
+module_type: narratives
+metadata:
+  id: synthesis_narratives
+  name: Synthesis Narratives
+  version: "1.0.0"
+  description: Narratives that frame learning as iterative and communal.
+  authors: ["fictional_collective"]
+  license: CC-BY-4.0
+  tags: ["narratives", "learning"]
+content:
+  narratives:
+    - id: mirror_and_river
+      title: The Mirror and the River
+      type: parable
+      themes: ["humility", "revision"]
+      associated_values: ["honesty", "care"]
+      usage_context: ["orientation", "ritual"]
+      content: "A community learns that a mirror reflects only one angle of the river, so they rotate it together and compare notes to reduce error."
+    - id: orchard_of_signals
+      title: The Orchard of Signals
+      type: allegory
+      themes: ["stewardship", "patience"]
+      associated_values: ["care", "responsibility"]
+      usage_context: ["teaching"]
+      content: "An orchard grows only when each keeper tends their section and shares what they learn about weather and soil with the others."

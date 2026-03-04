@@ -29,3 +29,11 @@ This fictional system explicitly rejects coercion, harm, and exclusivism. Consen
 ## Licensing
 
 This content is intended for open, educational use. Add a license file if you want explicit legal terms.
+
+## Readable Narratives
+
+For human-readable material:
+
+- `docs/readable/history.md`
+- `docs/readable/rituals.md`
+- `docs/readable/psychology.md`
